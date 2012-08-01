@@ -9,4 +9,6 @@ Please note, Twidere have an error reporting library inside, it will send crash 
 Twidere ant its extensions **developed by me** don't have any ads, and WILL NOT have any ads in the future.
 
 
+***
+
 Twidere is NOT affiliated with or supported by twitter.
