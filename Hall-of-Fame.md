@@ -4,13 +4,10 @@
 
 ####Contributors####
 
-
 * bestform https://github.com/bestform
 * Exa07 https://github.com/Exa07
 * Kernald https://github.com/Kernald
-* Luigi Van https://github.com/fdb713
 * untitaker https://github.com/untitaker
-* @kelvinwata
 
 ####Donators####
 
@@ -20,6 +17,11 @@
 * @jackbilldarren
 * @Scales_CHN
 * @sdjkx
+
+####Translators####
+
+* @fdb713 (Japanese)
+* @kelvinwata (Portuguese)
 
 -----------
 
