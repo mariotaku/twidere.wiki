@@ -12,10 +12,11 @@
 
 ####Donators####
 
+* @alexpenn15 ~~（西瓜瓜想要买下奴家）~~
 * @chenshaoju
+* @daithib8
 * @jackbilldarren
 * @Scales_CHN
-* @daithib8
 
 -----------
 
