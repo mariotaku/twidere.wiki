@@ -1,46 +1,46 @@
-###Use GTAP###
+###GTAP###
 
-I assuming "mygtap" is your application id.
+假设 "mygtap" 是你的应用ID。
 
-REST Base URL is https://mygtap.appspot.com/api/1/ (Don't forget "/" at the end!)
+REST Base URL 设定为 https://mygtap.appspot.com/api/1/ （不要丢了末尾的 "/" ！）
 
-Search Base URL is https://mygtap.appspot.com/search/ (Don't forget "/" at the end!)
+Search Base URL 设定为 https://mygtap.appspot.com/search/ （不要丢了末尾的 "/" ！）
 
-GTAP only support these basic features, so you don't need to set other addresses, it's useless.
+GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使设定了也没用。
 
-Check "Basic" in Auth type.
+认证方式选择 "Basic" 。
 
-###Use twip T mode###
+###twip T 模式###
 
-I assuming "https://example.com/twip/" is your twip address.
+假设 "https://example.com/twip/" 是你的twip地址。
 
-REST Base URL is "https://example.com/twip/t/1/" (Don't forget "/" at the end!)
+REST Base URL 设定为 "https://example.com/twip/t/1/" （不要丢了末尾的 "/" ！）
 
-Search Base URL is "https://example.com/twip/t/" (Don't forget "/" at the end!)
+Search Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
 
-OAuth Base URL is "https://example.com/twip/t/oauth/" (Don't forget "/" at the end!)
+OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末尾的 "/" ！）
 
-twip seems doesn't support image uploading, so you don't have to modify Upload Base URL.
+现在的twip似乎不支持图片上传，所以你没必要修改 Upload Base URL。
 
-Check "OAuth" in Auth type.
+认证方式选择 "OAuth" 。
 
-###Use twip O mode###
+###twip O模式###
 
-I assuming "https://example.com/twip/o/your_name/" is your twip address obtained.
+假设 "https://example.com/twip/o/your_name/" 是你获得的API地址。
 
-REST Base URL is "https://example.com/twip/o/your_name/" (Don't forget "/" at the end!)
+REST Base URL 设定为 "https://example.com/twip/o/your_name/" （不要丢了末尾的 "/" ！）
 
-Search Base URL is "https://example.com/twip/o/your_name/" (Don't forget "/" at the end!)
+Search Base URL 设定为 "https://example.com/twip/o/your_name/" （不要丢了末尾的 "/" ！）
 
-twip O mode only support these basic features, so you don't need to set other addresses, it's useless.
+twip O 模式只支持基本的功能，所以你不需要设定其他API地址，即使设定了也没用。
 
-Check "twip O mode" in Auth type.
+认证方式选择 "twip O mode" 。
 
-###Use [jtapi](https://github.com/mariotaku/jtapi)###
+###[jtapi](https://github.com/mariotaku/jtapi)###
 
-I assuming "https://myjtapi.appspot.com/" is your API address deployed.
+假设 "https://myjtapi.appspot.com/" 是你的API地址。
 
-After you deploy it to your cloud, go to that page, and you will see a instruction for Twidere.
+当你把jtapi部署到云之后，打开这个API地址，你会看到一个简要的Twidere的设定说明。
 
 ----------
-*You may need to enable "Ignore SSL Error" option in "Settings" - "Network".*
+*你可能需要启用“设定” - “网络” - “忽略SSL错误”。*
