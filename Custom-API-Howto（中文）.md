@@ -14,7 +14,7 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 
 假设 "https://example.com/twip/" 是你的twip地址。
 
-REST Base URL 设定为 "https://example.com/twip/t/1/" （不要丢了末尾的 "/" ！）
+REST Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
 
 Search Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
 
