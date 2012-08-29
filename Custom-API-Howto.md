@@ -14,7 +14,7 @@ Check "Basic" in Auth type.
 
 I assuming "https://example.com/twip/" is your twip address.
 
-REST Base URL is "https://example.com/twip/t/1/" (Don't forget "/" at the end!)
+REST Base URL is "https://example.com/twip/t/" (Don't forget "/" at the end!)
 
 Search Base URL is "https://example.com/twip/t/" (Don't forget "/" at the end!)
 
