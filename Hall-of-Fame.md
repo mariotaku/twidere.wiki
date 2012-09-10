@@ -11,6 +11,7 @@
 
 ####Donators####
 
+* @AcryanZhang
 * @alexpenn15 ~~（西瓜瓜想要买下奴家）~~
 * @chenshaoju
 * @daithib8
@@ -19,6 +20,7 @@
 * @heartboy3
 * @huxim
 * @jackbilldarren
+* @lordfriend
 * @mcfog
 * @Mokouno
 * @PhoenixEmik ~~（埃米克也想买下奴家）~~
