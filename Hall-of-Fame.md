@@ -29,6 +29,7 @@
 * @PhoenixEmik ~~（埃米克也想买下奴家）~~
 * @Scales_CHN
 * @sdjkx
+* @Y_Lucian
 
 ####Translators####
 
