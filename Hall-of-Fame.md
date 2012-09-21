@@ -22,8 +22,10 @@
 * @haibin
 * @heartboy3
 * @huxim
+* @jimmy_xu_wrk
 * @jackbilldarren
 * @lordfriend
+* @lyzgeorge
 * @mcfog
 * @Mokouno
 * @PhoenixEmik ~~（埃米克也想买下奴家）~~
