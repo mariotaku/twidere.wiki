@@ -13,6 +13,7 @@
 
 * @AcryanZhang
 * @alexpenn15 ~~（西瓜瓜想要买下奴家）~~
+* @BeerSun
 * @chenshaoju
 * @daithib8
 * @dokie
