@@ -23,8 +23,9 @@
 * @haibin
 * @heartboy3
 * @huxim
-* @jimmy_xu_wrk
 * @jackbilldarren
+* @jimmy_xu_wrk
+* @JLEEER
 * @lordfriend
 * @lyzgeorge
 * @mcfog
