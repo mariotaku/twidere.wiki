@@ -26,6 +26,7 @@
 * @jackbilldarren
 * @jimmy_xu_wrk
 * @JLEEER
+* @kirschner
 * @lordfriend
 * @lyzgeorge
 * @mcfog
