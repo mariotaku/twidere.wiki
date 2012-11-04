@@ -34,9 +34,39 @@ twip O 模式只支持基本的功能，所以你不需要设定其他API地址�
 
 ###[jtapi](https://github.com/mariotaku/jtapi)###
 
-假设 "https://myjtapi.appspot.com/" 是你的API地址。
+* 去 Google Appengine 用 Google Account 账户登录，申请一个新的 app。别的不用管。假设 "https://myjtapi.appspot.com/" 是你的API地址。
 
-当你把jtapi部署到云之后，打开这个API地址，你会看到一个简要的Twidere的设定说明。
+* 可能需要 Oracle 的 [JDK](http://jdk8.java.net/download.html)，因为我有，所以也没卸载了给你确认下。
 
-----------
-*你可能需要启用“设定” - “网络” - “忽略SSL错误”。*
+* 下载并解压 [appengine-java-sdk](https://developers.google.com/appengine/downloads#Google_App_Engine_SDK_for_Java)
+
+* 下载 @mariotaku 小朋友的 [jtapi](https://github.com/mariotaku/jtapi)，到 [Github](https://github.com/mariotaku/jtapi) 页面，点击左边的 zip 按钮。
+
+* 解压。把 war 复制到 appengine-java-sdk 解压的那个文件夹。
+
+* 用纯文本编辑器编辑 war/WEB-INF/appengine-web.xml，将 jtapitest：
+
+        <application>jtapitest</application>
+
+修改为你申请的 app 名称。（注：纯文本编辑器，Windows 下就是 e text editor 或者 ultraedit。不是记事本）
+
+* 然后打开开始菜单 - 运行 - 输入 “cmd.exe” 回车。
+
+        cd 你解压 appengine-java-sdk 的文件夹
+        ./bin/appcfg.cmd update ./war
+        [输入 Google 电子邮件账户和密码]
+
+看到 “Update completed successfully.” 你就成功了。
+
+* 打开 你的 app 名称.appspot.com，里面的前两个：
+
+        Rest Base Url：http://api.你的 app 名称.appspot.com/1.1/
+        Oauth Base Url: http://api.你的 app 名称.appspot.com/oauth/
+
+* 手机打开 twidere，点右上角的扳手，“网络”。勾选“忽略 ssl 错误”和“TCP DNS 查询方式”。
+
+* 点击自定义主机映射，第一行写“appspot.com”，第二行写“www.google.com”。
+
+* 回到 twidere 首页，点击硬盘图标，大大的 REST Base URL 输入第一个带 1.1 的那个，点击“高级”，Oauth Base URL 输入第二个带 oauth 的那个。
+
+* 输入推特用户名和密码，点击登录。
