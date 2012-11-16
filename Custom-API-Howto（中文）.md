@@ -22,11 +22,12 @@ OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末�
 
 ###twip O模式###
 
-**twip4与Twitter API 1.1不兼容！**
+<del>**twip4与Twitter API 1.1不兼容！**</del>
+**请更新到[twip](https://github.com/yegle/twip)最新版**
 
 假设 "https://example.com/twip/o/your_name/" 是你获得的API地址。
 
-REST Base URL 设定为 "https://example.com/twip/o/your_name/" （不要丢了末尾的 "/" ！）
+REST Base URL 设定为 "https://example.com/twip/o/your_name/1.1" （不要丢了末尾的 "/" ！）
 
 twip O 模式只支持基本的功能，所以你不需要设定其他API地址，即使设定了也没用。
 
