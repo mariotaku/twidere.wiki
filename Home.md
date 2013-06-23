@@ -1,1 +1,6 @@
-Welcome to the twidere wiki!
+* English
+
+* [简体中文] (Contents-zh_CN)
+
+* 正體中文
+
