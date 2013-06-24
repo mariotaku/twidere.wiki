@@ -1,5 +1,7 @@
 ## 目录 ##
 
+* [[获取Twidere|Get-Twidere]]
+
 * 注意事项
 
   * [[直接使用密码登录|Password-Sign-in-(zh_CN)]]
