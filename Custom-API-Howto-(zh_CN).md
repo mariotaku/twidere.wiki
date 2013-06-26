@@ -2,9 +2,13 @@
 
 设定API需要在登录界面内，因为认证方式复杂，所以必须重新登录。如果不想重新登录，很简单，下载SQLite编辑器自己改。
 
-![登录界面，右上角第一个菜单项就是“编辑API”](https://lh3.googleusercontent.com/-za0iaBjZ9I4/UcrlX_s73kI/AAAAAAAACWY/lOyEdw-rhxg/d/device-2013-06-26-205214.png)
+![登录界面](https://lh3.googleusercontent.com/-za0iaBjZ9I4/UcrlX_s73kI/AAAAAAAACWY/lOyEdw-rhxg/d/device-2013-06-26-205214.png)
 
-![“编辑API”界面，一般情况下后两项不需要也不能修改](https://lh3.googleusercontent.com/-whITji0yxug/UcrlYFHcBWI/AAAAAAAACWg/32cChWvt3cg/d/device-2013-06-26-205302.png)
+右上角第一个菜单项就是“编辑API”
+
+![“编辑API”界面](https://lh3.googleusercontent.com/-whITji0yxug/UcrlYFHcBWI/AAAAAAAACWg/32cChWvt3cg/d/device-2013-06-26-205302.png)
+
+一般情况下后两项不需要也不能修改
 
 ###JTAPI###
 
