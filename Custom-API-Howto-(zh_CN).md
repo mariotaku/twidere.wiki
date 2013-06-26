@@ -1,5 +1,11 @@
 ## 设定API ##
 
+设定API需要在登录界面内，因为认证方式复杂，所以必须重新登录。如果不想重新登录，很简单，下载SQLite编辑器自己改。
+
+https://lh3.googleusercontent.com/-za0iaBjZ9I4/UcrlX_s73kI/AAAAAAAACWY/lOyEdw-rhxg/d/device-2013-06-26-205214.png
+
+https://lh3.googleusercontent.com/-whITji0yxug/UcrlYFHcBWI/AAAAAAAACWg/32cChWvt3cg/d/device-2013-06-26-205302.png
+
 ###JTAPI###
 
 假设 "https://myjtapi.appspot.com/" 是你的twip地址。
