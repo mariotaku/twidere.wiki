@@ -11,3 +11,5 @@
 * 首次使用的设定
 
   * [[搭建/设定API|Custom-API-Howto-(zh_CN)]]
+
+  * [[自定义主机映射|Host-Mapping-Howto-(zh_CN)]]
