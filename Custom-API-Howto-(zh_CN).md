@@ -34,21 +34,8 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 
 认证方式选择 "Basic" 。
 
-###twip T 模式###
-
-**twip4与Twitter API 1.1不兼容！**
-
-假设 "https://example.com/twip/" 是你的twip地址。
-
-REST Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
-
-OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末尾的 "/" ！）
-
-认证方式选择 "OAuth" 。
-
 ###twip O模式###
 
-<del>**twip4与Twitter API 1.1不兼容！**</del>
 **请更新到[twip](https://github.com/yegle/twip)最新版**
 
 假设 "https://example.com/twip/o/your_name/" 是你获得的API地址。
@@ -58,6 +45,18 @@ REST Base URL 设定为 "https://example.com/twip/o/your_name/1.1/" （不要丢
 twip O 模式只支持基本的功能，所以你不需要设定其他API地址，即使设定了也没用。
 
 认证方式选择 "twip O mode" 。
+
+###twip T 模式###
+
+**twip4 T 模式与Twitter API 1.1不兼容！**
+
+假设 "https://example.com/twip/" 是你的twip地址。
+
+REST Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
+
+OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末尾的 "/" ！）
+
+认证方式选择 "OAuth" 。
 
 ## 搭建API ##
 
