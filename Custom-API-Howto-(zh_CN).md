@@ -26,9 +26,9 @@ https://jtapi-public-5.appspot.com/
 
 假设 "https://myjtapi.appspot.com/" 是你的twip地址。
 
-REST Base URL 设定为 "https://api.myjtapi.appspot.com/1.1/" （不要丢了末尾的 "/" ！）
+REST Base URL 设定为 "https://myjtapi.appspot.com/1.1/" （不要丢了末尾的 "/" ！）
 
-OAuth Base URL 设定为 "https://api.myjtapi.appspot.com/oauth/" （不要丢了末尾的 "/" ！）
+OAuth Base URL 设定为 "https://myjtapi.appspot.com/oauth/" （不要丢了末尾的 "/" ！）
 
 认证方式选择 "OAuth" 。
 
