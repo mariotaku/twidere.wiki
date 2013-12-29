@@ -46,29 +46,27 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 
 认证方式选择 "Basic" 。
 
-###twip O模式###
+###Twip###
 
 **请更新到[twip](https://github.com/yegle/twip)最新版**
 
-假设 "https://example.com/twip/o/your_name/" 是你获得的API地址。
+  * **Twip O 模式**
 
-REST Base URL 设定为 "https://example.com/twip/o/your_name/1.1/" （不要丢了末尾的 "/" ！）
+  假设 "https://example.com/twip/o/password/" 是你获得的API地址。
 
-twip O 模式只支持基本的功能，所以你不需要设定其他API地址，即使设定了也没用。
+  REST Base URL 设定为 "https://example.com/twip/o/password/1.1/" （不要丢了末尾的 "/" ！）
 
-认证方式选择 "twip O mode" 。
+  不需要设定其他API地址，认证方式选择 "twip O mode" 。
 
-###twip T 模式###
+  * **Twip T 模式**
 
-**twip4 T 模式与Twitter API 1.1不兼容！**
+  假设 "https://example.com/twip/" 是你的twip地址。
 
-假设 "https://example.com/twip/" 是你的twip地址。
+  REST Base URL 设定为 "https://example.com/twip/t/1.1/" （不要丢了末尾的 "/" ！）
 
-REST Base URL 设定为 "https://example.com/twip/t/" （不要丢了末尾的 "/" ！）
+  OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末尾的 "/" ！）
 
-OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末尾的 "/" ！）
-
-认证方式选择 "OAuth" 。
+  认证方式选择 "OAuth" 。
 
 ## 搭建API ##
 
@@ -86,28 +84,28 @@ OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末�
 
 * 解压，找到 `war` 目录。因为 `war` 是我们上传到 App Engine 的程序文件，为了方便起见，我们直接把这个目录复制到 App Engine SDK的目录下。
 
-    * **Windows下的部署**
+  * **Windows下的部署**
 
-    打开命令提示符。（在较新版本的Windows，比如 Window 7/8上，可以直接在解压好的目录里找到 `war` 目录，按住Shift然后右键单击 - 在命令提示符中打开）
+  打开命令提示符。（在较新版本的Windows，比如 Window 7/8上，可以直接在解压好的目录里找到 `war` 目录，按住Shift然后右键单击 - 在命令提示符中打开）
 
-    假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `D:\` 下面。执行如下命令。
+  假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `D:\` 下面。执行如下命令。
 
-    ````dos
-    D:\
-    cd appengine-java-sdk-1.8.8
-    bin\appcfg.cmd -A myjtapi update war
-    ````
+  ````dos
+  D:\
+  cd appengine-java-sdk-1.8.8
+  bin\appcfg.cmd -A myjtapi update war
+  ````
 
-    * **Linux下的部署**
+  * **Linux下的部署**
 
-    打开终端
+  打开终端
 
-    假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `~/` 下面。执行如下命令。
+  假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `~/` 下面。执行如下命令。
 
-    ````sh
-    cd ~/appengine-java-sdk-1.8.8
-    ./bin/appcfg.sh -A myjtapi update war
-    ````
+  ````sh
+  cd ~/appengine-java-sdk-1.8.8
+  ./bin/appcfg.sh -A myjtapi update war
+  ````
 
 在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
 
