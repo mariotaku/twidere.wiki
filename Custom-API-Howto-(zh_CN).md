@@ -74,26 +74,50 @@ OAuth Base URL 设定为 "https://example.com/twip/t/oauth/" （不要丢了末�
 
 ###[jtapi](https://github.com/mariotaku/jtapi)###
 
-* 去 Google Appengine 用 Google Account 账户登录，申请一个新的 app。别的不用管。假设 "https://myjtapi.appspot.com/" 是你的API地址。
+* 假设你部署时想用 `myjtapi` 作为 AppID。
 
-* 可能需要 Oracle 的 [JDK](http://jdk8.java.net/download.html)。
+* 去 Google App Engine 用 Google Account 账户登录，申请一个新的 app。别的不用管。假设 `https://myjtapi.appspot.com/"`是你的API地址。
+
+* 可能需要 Oracle 的 [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)，需要JDK 7以上。
 
 * 下载并解压 [appengine-java-sdk](https://developers.google.com/appengine/downloads#Google_App_Engine_SDK_for_Java)
 
-* [jtapi](https://github.com/mariotaku/jtapi)，到 [Github](https://github.com/mariotaku/jtapi) 页面，点击左边的 zip 按钮。
+* 到 [jtapi](https://github.com/mariotaku/jtapi) 的页面，找到 "Download ZIP" 按钮，点击下载最新版。
 
-* 解压。把 war 复制到 appengine-java-sdk 解压的那个文件夹。
+* 解压，找到 `war` 目录。因为 `war` 是我们上传到 App Engine 的程序文件，为了方便起见，我们直接把这个目录复制到 App Engine SDK的目录下。
 
-* 用纯文本编辑器编辑 war/WEB-INF/appengine-web.xml，将 jtapitest：
+    * **Windows下的部署**
 
-        <application>jtapitest</application>
+    打开命令提示符。（在较新版本的Windows，比如 Window 7/8上，可以直接在解压好的目录里找到 `war` 目录，按住Shift然后右键单击 - 在命令提示符中打开）
 
-修改为你申请的 app 名称。（注：纯文本编辑器，Windows 下就是 e text editor 或者 ultraedit。不是记事本）
+    假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `D:\` 下面。执行如下命令。
 
-* 然后打开开始菜单 - 运行 - 输入 “cmd.exe” 回车。
+    ````dos
+    D:\
+    cd appengine-java-sdk-1.8.8
+    bin\appcfg.cmd -A myjtapi update war
+    ````
 
-        cd 你解压 appengine-java-sdk 的文件夹
-        ./bin/appcfg.cmd update ./war
-        [输入 Google 电子邮件账户和密码]
+    * **Linux下的部署**
 
-看到 “Update completed successfully.” 你就成功了。
+    打开终端
+
+    假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `~/` 下面。执行如下命令。
+
+    ````sh
+    cd ~/appengine-java-sdk-1.8.8
+    ./bin/appcfg.sh -A myjtapi update war
+    ````
+
+在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
+
+````
+JTAPI 0.3 is running!
+--------------------------------
+Rest Base URL:		https://myjtapi.appspot.com/1.1/
+OAuth Base URL: 	https://myjtapi.appspot.com/oauth/
+--------------------------------
+How to use with Twidere:
+Enable "Ignore SSL Error", then set above URLs (It's better to use HTTPS.)
+--------------------------------
+````
