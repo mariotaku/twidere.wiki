@@ -26,9 +26,9 @@ https://jtapi-public-5.appspot.com/
 
 假设 "https://myjtapi.appspot.com/" 是你的twip地址。
 
-REST Base URL 设定为 "https://myjtapi.appspot.com/1.1/" （不要丢了末尾的 "/" ！）
+REST Base URL 设定为 "https://api.myjtapi.appspot.com/1.1/" （不要丢了末尾的 "/" ！）
 
-OAuth Base URL 设定为 "https://myjtapi.appspot.com/oauth/" （不要丢了末尾的 "/" ！）
+OAuth Base URL 设定为 "https://api.myjtapi.appspot.com/oauth/" （不要丢了末尾的 "/" ！）
 
 认证方式选择 "OAuth" 。
 
@@ -110,10 +110,10 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
 
 ````
-JTAPI 0.3 is running!
+JTAPI 0.4 is running!
 --------------------------------
-Rest Base URL:		https://myjtapi.appspot.com/1.1/
-OAuth Base URL: 	https://myjtapi.appspot.com/oauth/
+Rest Base URL:		https://api.myjtapi.appspot.com/1.1/
+OAuth Base URL: 	https://api.myjtapi.appspot.com/oauth/
 --------------------------------
 How to use with Twidere:
 Enable "Ignore SSL Error", then set above URLs (It's better to use HTTPS.)
