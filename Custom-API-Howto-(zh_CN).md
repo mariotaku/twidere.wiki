@@ -80,7 +80,7 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 
 * 下载并解压 [appengine-java-sdk](https://developers.google.com/appengine/downloads#Google_App_Engine_SDK_for_Java)
 
-* 到 [jtapi](https://github.com/mariotaku/jtapi) 的页面，找到 "Download ZIP" 按钮，点击下载最新版。
+* 到 [jtapi](https://github.com/mariotaku/jtapi) 的页面，找到 "Download ZIP" 按钮，点击下载最新版，假设最新版为0.4，那么它的整数版本号就是4。
 
 * 解压，找到 `war` 目录。因为 `war` 是我们上传到 App Engine 的程序文件，为了方便起见，我们直接把这个目录复制到 App Engine SDK的目录下。
 
@@ -94,6 +94,7 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
   D:\
   cd appengine-java-sdk-1.8.8
   bin\appcfg.cmd -A myjtapi update war
+  bin\appcfg.cmd -A myjtapi set_default_version war 4
   ````
 
   * **Linux下的部署**
@@ -105,6 +106,7 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
   ````sh
   cd ~/appengine-java-sdk-1.8.8
   ./bin/appcfg.sh -A myjtapi update war
+  ./bin/appcfg.sh -A myjtapi set_default_version war 4
   ````
 
 在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
