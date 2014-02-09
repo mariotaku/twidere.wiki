@@ -80,39 +80,39 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
 
 * 下载并解压 [appengine-java-sdk](https://developers.google.com/appengine/downloads#Google_App_Engine_SDK_for_Java)
 
-* 到 [jtapi](https://github.com/mariotaku/jtapi) 的页面，找到 "Download ZIP" 按钮，点击下载最新版，假设最新版为0.4，那么它的整数版本号就是4。
+* 到 [jtapi](https://github.com/mariotaku/jtapi) 的页面，找到 `dist` 目录，点击下载最新版，假设最新版为0.5，那么它的整数版本号就是5。
 
-* 解压，找到 `war` 目录。因为 `war` 是我们上传到 App Engine 的程序文件，为了方便起见，我们直接把这个目录复制到 App Engine SDK的目录下。
+* 解压，找到 `WEB-INF` 目录。为了方便起见，我们在App Engine SDK的目录下创建目录 `jtapi` ，并把 `WEB-INF` 复制到 `jtapi` 中。
 
   * **Windows下的部署**
 
-  打开命令提示符。（在较新版本的Windows，比如 Window 7/8上，可以直接在解压好的目录里找到 `war` 目录，按住Shift然后右键单击 - 在命令提示符中打开）
+  假设我们把下载好的 `appengine-java-sdk-1.8.9.zip` 解压到了 `D:\` 下面。执行如下命令。
 
-  假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `D:\` 下面。执行如下命令。
+  打开命令提示符。
 
   ````dos
   D:\
-  cd appengine-java-sdk-1.8.8
-  bin\appcfg.cmd -A myjtapi update war
-  bin\appcfg.cmd -A myjtapi set_default_version war 4
+  cd appengine-java-sdk-1.8.9
+  bin\appcfg.cmd -A myjtapi update jtapi
+  bin\appcfg.cmd -A myjtapi set_default_version jtapi 5
   ````
 
   * **Linux下的部署**
 
   打开终端
 
-  假设我们把下载好的 `appengine-java-sdk-1.8.8.zip` 解压到了 `~/` 下面。执行如下命令。
+  假设我们把下载好的 `appengine-java-sdk-1.8.9.zip` 解压到了 `~/` 下面。执行如下命令。
 
   ````sh
-  cd ~/appengine-java-sdk-1.8.8
-  ./bin/appcfg.sh -A myjtapi update war
-  ./bin/appcfg.sh -A myjtapi set_default_version war 4
+  cd ~/appengine-java-sdk-1.8.9
+  ./bin/appcfg.sh -A myjtapi update jtapi
+  ./bin/appcfg.sh -A myjtapi set_default_version jtapi 4
   ````
 
 在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
 
 ````
-JTAPI 0.4 is running!
+JTAPI 0.5 is running!
 --------------------------------
 Rest Base URL:		https://api.myjtapi.appspot.com/1.1/
 OAuth Base URL: 	https://api.myjtapi.appspot.com/oauth/
