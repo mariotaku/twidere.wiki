@@ -106,7 +106,7 @@ GTAP 只支持基本的功能，所以你不需要设定其他API地址，即使
   ````sh
   cd ~/appengine-java-sdk-1.8.9
   ./bin/appcfg.sh -A myjtapi update jtapi
-  ./bin/appcfg.sh -A myjtapi set_default_version jtapi 4
+  ./bin/appcfg.sh -A myjtapi set_default_version jtapi 5
   ````
 
 在提示输入用户名密码时输入后，看到 “Update completed successfully.” 你就成功了，用浏览器打开的话，应该会看到如下内容：
