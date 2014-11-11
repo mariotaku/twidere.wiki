@@ -12,6 +12,16 @@
 
 ###JTAPI###
 
+####OpenShift####
+
+假设 "https://jtapi.rhcloud.com/" 是你的jtapi地址。
+
+API URL Format 设定为 "https://jtapi.rhcloud.com/domain.[DOMAIN]/"
+
+认证方式选择 "OAuth" 。
+
+点击“自定义主机映射”，从映射列表中排除“jtapi.rhcloud.com”。
+
 ####AppEngine（被墙）####
 
 假设 "https://myjtapi.appspot.com/" 是你的jtapi地址。
@@ -23,16 +33,6 @@ API URL Format 设定为 "https://[DOMAIN].myjtapi.appspot.com/"
 点击右上角的扳手进入“设定”-“网络”。启用“忽略SSL错误”（可选：启用“TCP DNS 查询方式”）。
 
 点击“自定义主机映射”，添加一项。第一行写“appspot.com”，第二行写“www.google.com”或者从SmartHosts项目中找到的你喜欢的Google的IP。
-
-####OpenShift####
-
-假设 "https://jtapi.rhcloud.com/" 是你的jtapi地址。
-
-API URL Format 设定为 "https://jtapi.rhcloud.com/domain.[DOMAIN]/"
-
-认证方式选择 "OAuth" 。
-
-点击“自定义主机映射”，从映射列表中排除“jtapi.rhcloud.com”。
 
 ###GTAP###
 
