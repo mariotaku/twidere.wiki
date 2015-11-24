@@ -64,7 +64,9 @@ API URL Format 设定为 https://mygtap.appspot.com/[DOMAIN]/
 
 ## 搭建API ##
 
-###[jtapi](https://github.com/mariotaku/jtapi)###
+###[Twidere-API-Proxy-Go](https://github.com/TwidereProject/Twidere-API-Proxy-Go)###
+
+###~~[jtapi](https://github.com/mariotaku/jtapi)~~ 太麻烦，弃了###
 
 * 假设你部署时想用 `myjtapi` 作为 AppID。
 
