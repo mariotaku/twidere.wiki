@@ -1,0 +1,1 @@
+Currently Twidere works for GNU Social instances like [Quitter.se](https://quitter.se) via Basic authorization.
