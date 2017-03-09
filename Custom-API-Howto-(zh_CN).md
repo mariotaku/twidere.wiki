@@ -64,6 +64,8 @@ API URL Format 设定为 https://mygtap.appspot.com/[DOMAIN]/
 
 ## 搭建API ##
 
+###[Nginx 反向代理](https://gist.github.com/mariotaku/f1d61ec9cded3b0ed01f049bb5ddd840)###
+
 ###[Twidere-API-Proxy-Go](https://github.com/TwidereProject/Twidere-API-Proxy-Go)###
 
 ###~~[jtapi](https://github.com/mariotaku/jtapi)~~ 太麻烦，弃了###
